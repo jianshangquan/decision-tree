@@ -272,7 +272,7 @@ class DecisionTreeClassifier:
         cleaned_labels = [int(label) for label in labels]
 
         self.n_features_ = n_features
-        self.classes_ = sorted(set(cleaned_labels))
+        self.classes_ = sorted(set[int](cleaned_labels))
         self.n_leaves_ = 0
         self.depth_ = 0
 
@@ -376,3 +376,4 @@ def accuracy_score(labels: list[int], predictions: list[int]) -> float:
         if int(labels[sample_index]) == int(predictions[sample_index])
     )
     return correct / len(labels)
+
